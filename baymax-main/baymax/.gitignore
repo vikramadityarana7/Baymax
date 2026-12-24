@@ -1,0 +1,18 @@
+# Python and Django
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.sqlite3
+refresh*.txt
+
+# Node and editor artifacts
+node_modules/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
